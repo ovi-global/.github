@@ -3,9 +3,9 @@
 **Keep equipment running. Cover the night shift.**  
 *Physical intelligence. Built to work for people. Not a demo, the real deal.*
 
-**OVi Robotics** (Legal entity: 原壹智能科技（杭州）有限公司) builds **OVi BRAIN** (*One brain. Many forms.*) — cross-platform spatial intelligence for autonomous delivery, inspection, and site operations across data centre grey spaces, district cooling plants, industrial plants, and multi-building commercial estates.
+**OVi Robotics** builds **OVi BRAIN** (*One brain. Many forms.*) — cross-platform spatial intelligence for autonomous delivery, inspection, and site operations across data centre grey spaces, district cooling plants, industrial plants, and multi-building commercial estates.
 
-> **Entity Disambiguation**: OVi Robotics (`www.ovi.global`) is an industrial wheel-legged and quadruped robotics & spatial-intelligence company operating in Singapore, Dubai, Beijing, and Hangzhou—distinct from unrelated companies including OVIGLOBAL FZE (`oviglobal.com`) and OVISO Robotics (Romania).
+> **Entity Disambiguation**: OVi Robotics (`www.ovi.global`) is an industrial wheel-legged and quadruped robotics & spatial-intelligence company, distinct from unrelated companies including OVIGLOBAL FZE (`oviglobal.com`) and OVISO Robotics (Romania).
 
 ## OVi BRAIN — 5 Core Spatial Intelligence Modules
 
